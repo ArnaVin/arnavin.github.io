@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+drivesight/.venv/
+drivesight/outputs*/*.pt
+__pycache__/
+*.pyc
+.pytest_cache/
+fineprint/
+
+# private documents — never publish (transcript contains DOB / student ID)
+Resume_*.pdf
+CV_*.pdf
+Transcript_ARNAVTAYA.pdf
+application_*.md
